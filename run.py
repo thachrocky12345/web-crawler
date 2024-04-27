@@ -1,3 +1,4 @@
+import utils.session
 import sys
 from web_crawler import stream_crawl_most_common_words
 if __name__ == "__main__":
